@@ -1,0 +1,337 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Of World | 葡萄牙旧房翻新与装修改造</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="loader-logo-text">LOST OF WORLD</span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill" id="loaderBarFill"></div>
+            </div>
+        </div>
+    </div>
+    <nav class="nav" id="nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="nav-logo-text">LOST OF WORLD</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" class="nav-link">服务</a></li>
+                <li><a href="#projects" class="nav-link">作品</a></li>
+                <li><a href="#process" class="nav-link">流程</a></li>
+                <li><a href="#about" class="nav-link">关于</a></li>
+                <li><a href="#contact" class="nav-link btn-nav">联系我们</a></li>
+            </ul>
+            <button class="nav-menu-btn" id="menuBtn" aria-label="Toggle menu">
+                <span class="menu-btn-line"></span>
+                <span class="menu-btn-line"></span>
+                <span class="menu-btn-line"></span>
+            </button>
+        </div>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-content">
+            <a href="#services" class="mobile-menu-link">服务</a>
+            <a href="#projects" class="mobile-menu-link">作品</a>
+            <a href="#process" class="mobile-menu-link">流程</a>
+            <a href="#about" class="mobile-menu-link">关于</a>
+            <a href="#contact" class="mobile-menu-link">联系我们</a>
+        </div>
+    </div>
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-gradient-1"></div>
+            <div class="hero-gradient-2"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" id="heroBadge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">葡萄牙专业装修改造</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line"><span class="title-line-inner" data-reveal>旧房焕新</span></span>
+                <span class="title-line"><span class="title-line-inner" data-reveal>空间重生</span></span>
+            </h1>
+            <p class="hero-subtitle" data-reveal data-delay="200">
+                在葡萄牙，我们用心改造每一处旧空间<br class="desktop-only">
+                让老房子重获新生，让生活回归美好
+            </p>
+            <div class="hero-actions" data-reveal data-delay="400">
+                <a href="#projects" class="btn-primary">
+                    <span class="btn-text">探索作品</span>
+                    <span class="btn-arrow"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                </a>
+                <a href="#contact" class="btn-secondary">
+                    <span class="btn-text">预约咨询</span>
+                </a>
+            </div>
+            <div class="hero-scroll-indicator" data-reveal data-delay="600">
+                <div class="scroll-line"><div class="scroll-line-inner"></div></div>
+                <span class="scroll-text">滚动探索</span>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item" data-reveal data-delay="800"><span class="stat-number" data-count="500">0</span><span class="stat-suffix">+</span><span class="stat-label">完成项目</span></div>
+            <div class="stat-item" data-reveal data-delay="900"><span class="stat-number" data-count="15">0</span><span class="stat-suffix">年</span><span class="stat-label">行业经验</span></div>
+            <div class="stat-item" data-reveal data-delay="1000"><span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span><span class="stat-label">客户满意度</span></div>
+        </div>
+    </section>
+    <section class="services" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" data-reveal>我们的服务</span>
+                <h2 class="section-title" data-reveal>全方位旧房改造<br class="desktop-only">服务方案</h2>
+                <p class="section-subtitle" data-reveal>从设计到施工，一站式解决您的旧房翻新需求</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-reveal data-delay="100">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M24 4L4 18V44H18V30H30V44H44V18L24 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3 class="service-title">旧房翻新</h3>
+                    <p class="service-desc">全面翻新您的旧房，从拆除到装修，让老房子焕然一新</p>
+                    <div class="service-features"><span class="feature-tag">墙面改造</span><span class="feature-tag">地板更换</span><span class="feature-tag">水电改造</span></div>
+                </div>
+                <div class="service-card" data-reveal data-delay="200">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="2" stroke="currentColor" stroke-width="2"/><path d="M6 18H42M18 6V42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div>
+                    <h3 class="service-title">空间改造</h3>
+                    <p class="service-desc">重新规划空间布局，让每一平米都发挥最大价值</p>
+                    <div class="service-features"><span class="feature-tag">结构改造</span><span class="feature-tag">格局优化</span><span class="feature-tag">收纳设计</span></div>
+                </div>
+                <div class="service-card" data-reveal data-delay="300">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="18" stroke="currentColor" stroke-width="2"/><path d="M18 24L22 28L30 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+                    <h3 class="service-title">设计定制</h3>
+                    <p class="service-desc">专业设计团队，为您打造独一无二的家居风格</p>
+                    <div class="service-features"><span class="feature-tag">室内设计</span><span class="feature-tag">3D效果图</span><span class="feature-tag">色彩搭配</span></div>
+                </div>
+                <div class="service-card" data-reveal data-delay="400">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M10 44V24L24 10L38 24V44H28V34H20V44H10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="19" y="26" width="10" height="8" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <h3 class="service-title">厨房卫浴</h3>
+                    <p class="service-desc">厨房、卫生间等专业空间深度改造，提升生活品质</p>
+                    <div class="service-features"><span class="feature-tag">橱柜定制</span><span class="feature-tag">卫浴升级</span><span class="feature-tag">防水工程</span></div>
+                </div>
+                <div class="service-card" data-reveal data-delay="500">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M8 44V20L24 6L40 20V44" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 44V30H28V44" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <h3 class="service-title">阳台露台</h3>
+                    <p class="service-desc">阳台、露台等户外空间改造，打造您的休闲天地</p>
+                    <div class="service-features"><span class="feature-tag">封阳台</span><span class="feature-tag">防水隔热</span><span class="feature-tag">景观营造</span></div>
+                </div>
+                <div class="service-card" data-reveal data-delay="600">
+                    <div class="service-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none"><path d="M12 44V28L24 14L36 28V44" stroke="currentColor" stroke-width="2"/><path d="M24 14V44" stroke="currentColor" stroke-width="2"/><circle cx="24" cy="24" r="3" stroke="currentColor" stroke-width="2"/></svg></div>
+                    <h3 class="service-title">智能家居</h3>
+                    <p class="service-desc">装修同步智能家居布线，让旧房也拥有未来科技</p>
+                    <div class="service-features"><span class="feature-tag">智能照明</span><span class="feature-tag">智能安防</span><span class="feature-tag">全屋智能</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="showcase">
+        <div class="showcase-container">
+            <div class="showcase-item" data-reveal>
+                <div class="showcase-image" style="background: linear-gradient(135deg, #2a2a3e 0%, #1a1a2e 100%);">
+                    <div class="showcase-overlay"><span class="showcase-label">Before</span></div>
+                </div>
+                <div class="showcase-image" style="background: linear-gradient(135deg, #f5f0e8 0%, #e8dcc8 100%);">
+                    <div class="showcase-overlay"><span class="showcase-label">After</span></div>
+                </div>
+                <div class="showcase-divider"></div>
+            </div>
+        </div>
+        <div class="showcase-text">
+            <span class="section-tag" data-reveal>蜕变见证</span>
+            <h2 class="showcase-title" data-reveal>从陈旧到<br class="desktop-only">惊艳</h2>
+            <p class="showcase-desc" data-reveal>每一次改造都是一次蜕变，我们让老旧空间焕发全新生命力</p>
+            <a href="#projects" class="btn-link" data-reveal><span>查看更多案例</span><span class="btn-link-arrow">→</span></a>
+        </div>
+    </section>
+    <section class="projects" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" data-reveal>精选作品</span>
+                <h2 class="section-title" data-reveal>每一个项目都是<br class="desktop-only">艺术品的诞生</h2>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card project-card--large" data-reveal data-delay="100">
+                    <div class="project-image" style="background: linear-gradient(145deg, #2d2d3a 0%, #1a1a2e 100%);">
+                        <div class="project-pattern project-pattern--1"></div>
+                    </div>
+                    <div class="project-info"><span class="project-category">里斯本旧公寓翻新</span><h3 class="project-title">老城区120m2复古翻新</h3><p class="project-desc">保留原有石墙结构，融入现代简约设计</p><div class="project-meta"><span>📍 里斯本</span><span>📐 120m2</span><span>⏱ 3个月</span></div></div>
+                </div>
+                <div class="project-card" data-reveal data-delay="200">
+                    <div class="project-image" style="background: linear-gradient(145deg, #3d2d2d 0%, #2e1a1a 100%);">
+                        <div class="project-pattern project-pattern--2"></div>
+                    </div>
+                    <div class="project-info"><span class="project-category">波尔图工作室改造</span><h3 class="project-title">Loft工业风改造</h3><p class="project-desc">旧仓库变身时尚Loft空间</p><div class="project-meta"><span>📍 波尔图</span><span>📐 85m2</span></div></div>
+                </div>
+                <div class="project-card" data-reveal data-delay="300">
+                    <div class="project-image" style="background: linear-gradient(145deg, #2d3d2d 0%, #1a2e1a 100%);">
+                        <div class="project-pattern project-pattern--3"></div>
+                    </div>
+                    <div class="project-info"><span class="project-category">法鲁海滨别墅</span><h3 class="project-title">地中海风格翻新</h3><p class="project-desc">传统葡萄牙元素与现代美学融合</p><div class="project-meta"><span>📍 法鲁</span><span>📐 200m2</span></div></div>
+                </div>
+                <div class="project-card" data-reveal data-delay="200">
+                    <div class="project-image" style="background: linear-gradient(145deg, #3d3d2d 0%, #2e2e1a 100%);">
+                        <div class="project-pattern project-pattern--4"></div>
+                    </div>
+                    <div class="project-info"><span class="project-category">科英布拉老宅翻新</span><h3 class="project-title">学院区精品民宿改造</h3><p class="project-desc">百年老宅变身网红民宿</p><div class="project-meta"><span>📍 科英布拉</span><span>📐 150m2</span></div></div>
+                </div>
+                <div class="project-card" data-reveal data-delay="300">
+                    <div class="project-image" style="background: linear-gradient(145deg, #2d2d3d 0%, #1a1a2e 100%);">
+                        <div class="project-pattern project-pattern--5"></div>
+                    </div>
+                    <div class="project-info"><span class="project-category">阿尔布费拉度假屋</span><h3 class="project-title">Algarve海滨度假屋</h3><p class="project-desc">悬崖边的完美度假空间</p><div class="project-meta"><span>📍 阿尔布费拉</span><span>📐 180m2</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="process" id="process">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" data-reveal>合作流程</span>
+                <h2 class="section-title" data-reveal>四步打造<br class="desktop-only">理想空间</h2>
+                <p class="section-subtitle" data-reveal>透明高效的合作流程，让您全程放心</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step" data-reveal data-delay="100">
+                    <div class="step-number"><span class="step-num">01</span><span class="step-connector"></span></div>
+                    <div class="step-content"><h3 class="step-title">需求沟通</h3><p class="step-desc">深入了解您的需求、喜好与预算，免费上门测量</p></div>
+                </div>
+                <div class="process-step" data-reveal data-delay="200">
+                    <div class="step-number"><span class="step-num">02</span><span class="step-connector"></span></div>
+                    <div class="step-content"><h3 class="step-title">方案设计</h3><p class="step-desc">专业设计师提供3D效果图，确定最终方案与详细报价</p></div>
+                </div>
+                <div class="process-step" data-reveal data-delay="300">
+                    <div class="step-number"><span class="step-num">03</span><span class="step-connector"></span></div>
+                    <div class="step-content"><h3 class="step-title">精准施工</h3><p class="step-desc">经验丰富的施工团队，严格把控每一个环节，定期汇报进度</p></div>
+                </div>
+                <div class="process-step" data-reveal data-delay="400">
+                    <div class="step-number"><span class="step-num">04</span></div>
+                    <div class="step-content"><h3 class="step-title">验收交付</h3><p class="step-desc">全方位验收检测，质量保证，售后无忧</p></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="testimonials">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" data-reveal>客户评价</span>
+                <h2 class="section-title" data-reveal>客户的心声</h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p class="testimonial-text">"Lost Of World 把我们里斯本的老房子彻底变了样，从设计到施工都非常专业，超出预期！"</p>
+                        <div class="testimonial-author"><div class="author-avatar">李</div><div class="author-info"><span class="author-name">李明</span><span class="author-detail">里斯本 旧公寓翻新</span></div></div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p class="testimonial-text">"施工团队非常认真，每天汇报进度，遇到问题及时解决。最终效果比效果图还漂亮！"</p>
+                        <div class="testimonial-author"><div class="author-avatar">王</div><div class="author-info"><span class="author-name">王芳</span><span class="author-detail">波尔图 工作室改造</span></div></div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+                        <p class="testimonial-text">"预算透明，没有隐形消费，质量超出预期。强烈推荐给在葡萄牙要做装修的朋友！"</p>
+                        <div class="testimonial-author"><div class="author-avatar">张</div><div class="author-info"><span class="author-name">张伟</span><span class="author-detail">法鲁 别墅翻新</span></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonials-dots" id="testimonialsDots">
+                <button class="dot active" data-index="0"></button>
+                <button class="dot" data-index="1"></button>
+                <button class="dot" data-index="2"></button>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-visual" data-reveal>
+                    <div class="about-image-main" style="background: linear-gradient(135deg, #e8dcc8 0%, #c4b59a 50%, #a08b72 100%);">
+                        <div class="about-image-pattern"><div class="pattern-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
+                    </div>
+                    <div class="about-image-float">
+                        <div class="float-badge"><span class="float-badge-number">15</span><span class="float-badge-text">年专注旧房改造</span></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag" data-reveal>关于我们</span>
+                    <h2 class="section-title" data-reveal>用匠心<br class="desktop-only">雕琢每一处空间</h2>
+                    <p class="about-text" data-reveal>Lost Of World 成立于葡萄牙，是一家专注于旧房翻新与装修改造的专业公司。我们相信，每一栋老建筑都有它独特的故事，而我们的工作，就是让这些故事以全新的方式继续书写。</p>
+                    <p class="about-text" data-reveal>我们的团队由经验丰富的设计师和施工技师组成，精通葡萄牙传统建筑风格与现代设计理念的融合。从里斯本的老城区到波尔图的葡萄酒窖改造，我们已完成了超过500个精品项目。</p>
+                    <div class="about-features" data-reveal>
+                        <div class="about-feature"><span class="feature-icon">✦</span><span class="feature-text">葡萄牙本地团队，精通葡式建筑</span></div>
+                        <div class="about-feature"><span class="feature-icon">✦</span><span class="feature-text">透明报价，无隐形消费</span></div>
+                        <div class="about-feature"><span class="feature-icon">✦</span><span class="feature-text">完工后3年质保</span></div>
+                        <div class="about-feature"><span class="feature-icon">✦</span><span class="feature-text">支持中英文/葡文服务</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cta">
+        <div class="cta-container">
+            <div class="cta-bg-shapes">
+                <div class="cta-shape cta-shape--1"></div>
+                <div class="cta-shape cta-shape--2"></div>
+                <div class="cta-shape cta-shape--3"></div>
+            </div>
+            <div class="cta-content">
+                <h2 class="cta-title" data-reveal>准备好开启<br class="desktop-only">您的改造之旅了吗？</h2>
+                <p class="cta-subtitle" data-reveal>立即联系我们，获取免费上门测量与设计方案</p>
+                <div class="cta-actions" data-reveal>
+                    <a href="#contact" class="btn-primary btn-primary--large"><span>免费预约咨询</span><span class="btn-arrow"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag" data-reveal>联系我们</span>
+                <h2 class="section-title" data-reveal>让我们聊聊<br class="desktop-only">您的项目</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-reveal>
+                    <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 5.03 7.03 1 12 1C16.97 1 21 5.03 21 10Z" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="10" r="3" stroke="currentColor" stroke-width="2"/></svg></div><div class="contact-text"><span class="contact-label">地址</span><span class="contact-value">葡萄牙里斯本市中心</span></div></div>
+                    <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M22 16.92V19.92C22 20.48 21.56 20.93 21 20.97C20.17 21.03 19.35 21 18.5 20.83C15.68 20.23 13.03 18.92 10.83 17C8.77 15.17 7.17 13 6 10.58C5.12 8.83 4.5 6.92 4.21 4.93C4.13 4.36 4.53 3.83 5.11 3.76L8.11 3.33C8.58 3.26 9.06 3.56 9.17 4.03L9.83 6.83C9.93 7.28 9.76 7.75 9.37 8L8.17 9C9.38 11.12 11.12 12.86 13.24 14.07L14.33 12.83C14.72 12.44 15.19 12.28 15.64 12.37L18.44 13.03C18.91 13.14 19.21 13.62 19.14 14.09L18.71 17.09" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="contact-text"><span class="contact-label">电话</span><span class="contact-value">+351 XXX XXX XXX</span></div></div>
+                    <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2"/><path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="contact-text"><span class="contact-label">邮箱</span><span class="contact-value">info@lostofworld.pt</span></div></div>
+                    <div class="contact-item"><div class="contact-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/><path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></div><div class="contact-text"><span class="contact-label">工作时间</span><span class="contact-value">周一至周五 9:00 - 18:00</span></div></div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group"><label for="name" class="form-label">姓名</label><input type="text" id="name" name="name" class="form-input" placeholder="您的姓名" required></div>
+                    <div class="form-group"><label for="phone" class="form-label">电话</label><input type="tel" id="phone" name="phone" class="form-input" placeholder="联系电话" required></div>
+                    <div class="form-group"><label for="email" class="form-label">邮箱</label><input type="email" id="email" name="email" class="form-input" placeholder="电子邮箱"></div>
+                    <div class="form-group"><label for="project" class="form-label">项目类型</label><select id="project" name="project" class="form-input form-select"><option value="">请选择项目类型</option><option value="renovation">旧房翻新</option><option value="remodeling">空间改造</option><option value="design">设计定制</option><option value="kitchen">厨房卫浴</option><option value="other">其他</option></select></div>
+                    <div class="form-group form-group--textarea"><label for="message" class="form-label">项目描述</label><textarea id="message" name="message" class="form-input form-textarea" rows="4" placeholder="请描述您的项目需求、房屋面积、所在地区等信息"></textarea></div>
+                    <button type="submit" class="btn-primary btn-primary--full"><span>发送咨询</span><span class="btn-arrow"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M5 10H15M15 10L10 5M15 10L10 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand"><h3 class="footer-logo">LOST OF WORLD</h3><p class="footer-tagline">葡萄牙专业旧房翻新与装修改造</p></div>
+                <div class="footer-links">
+                    <div class="footer-col"><h4 class="footer-col-title">服务</h4><a href="#services" class="footer-link">旧房翻新</a><a href="#services" class="footer-link">空间改造</a><a href="#services" class="footer-link">设计定制</a><a href="#services" class="footer-link">厨房卫浴</a></div>
+                    <div class="footer-col"><h4 class="footer-col-title">公司</h4><a href="#about" class="footer-link">关于我们</a><a href="#projects" class="footer-link">作品案例</a><a href="#process" class="footer-link">合作流程</a><a href="#contact" class="footer-link">联系我们</a></div>
+                    <div class="footer-col"><h4 class="footer-col-title">关注</h4><a href="#" class="footer-link">Instagram</a><a href="#" class="footer-link">Facebook</a><a href="#" class="footer-link">微信公众号</a></div>
+                </div>
+            </div>
+            <div class="footer-bottom"><p class="footer-copyright">© 2026 Lost Of World. All rights reserved.</p></div>
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
